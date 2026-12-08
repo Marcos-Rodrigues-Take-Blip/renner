@@ -1,0 +1,36 @@
+{
+  "situacao": "ABERTA",
+  "pagamentoEfetuado": false,
+  "dataVencimentoFatura": "2027-01-10",
+  "dataVencimentoReal": "2027-01-11",
+  "dataFechamento": "2026-12-24",
+  "valorTotal": -249.56,
+  "saldoAnterior": -268.76,
+  "flagEmiteExtrato": false,
+  "saldoAtualizado": -249.56,
+  "valorDebitosFatura": 19.2,
+  "saldoFinanciadoPagamentoMinimo": -249.56,
+  "valorPagamentoMinimoComEncargos": -249.56,
+  "lancamentosFatura": [
+    {
+      "descricaoTipoTransacao": "PARCELAMENTO DA FATURA",
+      "descricaoTipoEvento": "Ajuste",
+      "complemento": "Parc. 2/2",
+      "valorReal": 19.2,
+      "valorUSD": 0,
+      "numeroParcela": 2,
+      "quantidadeParcelas": 2,
+      "dataHoraTransacao": "2026-10-28T00:00:00.000Z",
+      "nomeEstabelecimento": "",
+      "descricaoEstabelecimento": "",
+      "nomeFantasiaEstabelecimento": "",
+      "flagCredito": false,
+      "descricaoGrupoMCC": "",
+      "titular": true,
+      "nomePortador": "RENATA RENNER",
+      "numeroCartaoMascarado": "4745********1234",
+      "flagSolicitouContestacao": false,
+      "descricaoAbreviada": "PARCELAMENTO DA FATURA"
+    }
+  ]
+}

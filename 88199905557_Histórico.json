@@ -1,0 +1,54 @@
+{
+  "faturas": [
+        {
+            "situacao": "FECHADA",
+            "pagamentoEfetuado": true,
+            "dataVencimento": "2026-10-05",
+            "dataFechamento": "2026-09-21",
+            "valorTotal": 537.42,
+            "valorMinimo": 100.93,
+            "saldoAnterior": 772.78,
+            "flagEmiteExtrato": true,
+            "flagFaturaAtual": false,
+            "cetMensal": 21.53,
+            "cetAnual": 971.87,
+            "valorPagamento": 585.41,
+            "saldoAtualizado": -47.99,
+            "valorDebitos": 537.42,
+            "statusPagamento": "INTEGRAL"
+        },
+        {
+            "situacao": "FECHADA",
+            "pagamentoEfetuado": true,
+            "dataVencimento": "2026-11-05",
+            "dataFechamento": "2026-10-22",
+            "valorTotal": 621.12,
+            "valorMinimo": 113.48,
+            "saldoAnterior": 537.42,
+            "flagEmiteExtrato": true,
+            "flagFaturaAtual": false,
+            "cetMensal": 21.62,
+            "cetAnual": 981.57,
+            "valorPagamento": 621.12,
+            "saldoAtualizado": 0.0,
+            "valorDebitos": 669.11,
+            "statusPagamento": "INTEGRAL"
+        },
+        {
+            "situacao": "FECHADA",
+            "pagamentoEfetuado": false,
+            "dataVencimento": "2026-12-05",
+            "dataFechamento": "2026-11-23",
+            "valorTotal": 613.23,
+            "valorMinimo": 112.3,
+            "saldoAnterior": 621.12,
+            "flagEmiteExtrato": true,
+            "flagFaturaAtual": false,
+            "cetMensal": 21.53,
+            "cetAnual": 971.87,
+            "valorPagamento": 0.0,
+            "saldoAtualizado": 613.23,
+            "valorDebitos": 613.23
+        }
+  ]
+}
